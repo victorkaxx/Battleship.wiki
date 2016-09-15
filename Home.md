@@ -1,6 +1,6 @@
 #Team and Title Details
 
-![Battleship](https://github.com/victorkaxx/Battleship/wiki/img/Battleship.png)
+![Battleship](/wiki/img/Battleship.png)
 
 **BATTLESHIP**
 
